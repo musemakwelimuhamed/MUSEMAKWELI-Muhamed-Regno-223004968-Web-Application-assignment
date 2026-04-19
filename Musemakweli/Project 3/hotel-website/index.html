@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moon Hotel -healthly Dining & Stay</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Scroll to Top Button -->
+<button id="scroll-top-btn" class="scroll-top-btn" style="display: none;">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- Header Section with Navigation -->
+<div class="header">
+    <div class="logo-container">
+        <div class="logo">
+            <h1>🌙 MOON HOTEL</h1>
+            <p>Be heathly</p>
+        </div>
+    </div>
+    
+    <div class="nav-container">
+        <div class="nav-links">
+            <a href="#" class="nav-link active" data-page="home">Home</a>
+            <a href="#" class="nav-link" data-page="about">About Us</a>
+            <a href="#" class="nav-link" data-page="menu">Menu</a>
+            <a href="#" class="nav-link" data-page="order">Order</a>
+            <a href="#" class="nav-link" data-page="gallery">Gallery</a>
+            <a href="#" class="nav-link" data-page="contact">Contact Us</a>
+        </div>
+    </div>
+</div>
+
+<!-- Main Content Container -->
+<div class="main-container">
+    
+    <!-- PAGE 1: HOME -->
+    <div id="home-page" class="page active-page">
+        <!-- Breadcrumb Navigation -->
+        <div class="breadcrumb">
+            <a href="#" data-page="home" class="breadcrumb-link active-breadcrumb">Home</a>
+        </div>
+        
+        <div class="hero-section">
+            <div class="hero-content">
+                <h2>Welcome to Moon Hotel</h2>
+                <p>Experience the finest dining and luxurious atmosphere</p>
+                <a href="#" class="btn-primary" data-page="menu">View Our Menu</a>
+            </div>
+        </div>
+        
+        <!-- Opening Hours Banner -->
+        <div class="opening-hours-banner">
+            <div class="hours-content">
+                <i class="fas fa-clock"></i>
+                <div class="hours-text">
+                    <strong>Restaurant Opening Hours:</strong> Monday - Sunday | 8:00 AM - 11:00 PM
+                </div>
+                <div class="hours-details">
+                    <span class="breakfast"> Breakfast: 8AM - 11AM</span>
+                    <span class="lunch">Lunch: 12PM - 3PM</span>
+                    <span class="dinner"> Dinner: 6PM - 11PM</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="features-section">
+            <div class="section-title">
+                <h2>Why Choose Us</h2>
+            </div>
+            <div class="features-container">
+                <div class="feature-card">
+                    <div class="feature-icon"></div>
+                    <h3>Exquisite Cuisine</h3>
+                    <p>Prepared by world-class chefs using fresh ingredients</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"></div>
+                    <h3>Elegant Ambiance</h3>
+                    <p>Perfect setting for romantic dinners and family gatherings</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"></div>
+                    <h3>5-Star Service</h3>
+                    <p>Attentive staff ensuring memorable experience</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 2: ABOUT US -->
+    <div id="about-page" class="page">
+        <!-- Breadcrumb Navigation -->
+        <div class="breadcrumb">
+            <a href="#" data-page="home" class="breadcrumb-link">Home</a>
+            <span class="breadcrumb-separator">›</span>
+            <a href="#" data-page="about" class="breadcrumb-link active-breadcrumb">About Us</a>
+        </div>
+        
+        <div class="about-section">
+            <div class="about-header">
+                <h2>About Moon Hotel</h2>
+                <p>Discover our story</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Established 1995</h3>
+                    <p>Moon Hotel has been a beacon of luxury and hospitality for over two decades. Nestled in the heart of the city, we offer a perfect blend of traditional elegance and modern comfort.</p>
+                    <p>Our restaurant serves authentic international cuisine with a focus on fresh, locally-sourced ingredients. Every dish is crafted with passion and served with pride.</p>
+                    <p>Whether you're here for a business lunch, romantic dinner, or family celebration, Moon Hotel promises an unforgettable experience.</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/about.jpg" alt="Moon Hotel Interior" class="about-img">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 3: MENU (Using HTML Table) -->
+    <div id="menu-page" class="page">
+        <!-- Breadcrumb Navigation -->
+        <div class="breadcrumb">
+            <a href="#" data-page="home" class="breadcrumb-link">Home</a>
+            <span class="breadcrumb-separator">›</span>
+            <a href="#" data-page="menu" class="breadcrumb-link active-breadcrumb">Menu</a>
+        </div>
+        
+        <div class="menu-section">
+            <div class="section-title">
+                <h2>Our Special Menu</h2>
+                <p>Carefully crafted dishes for every palate</p>
+            </div>
+            
+            <div class="menu-category">
+                <h3> Fish Specialties</h3>
+                <table class="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Description</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Grilled Salmon</td>
+                            <td>Fresh Atlantic salmon with lemon butter sauce</td>
+                            <td>$24.99</td>
+                        </tr>
+                        <tr>
+                            <td>Lemon Herb Tilapia</td>
+                            <td>Pan-seared tilapia with herbs and citrus</td>
+                            <td>$18.99</td>
+                        </tr>
+                        <tr>
+                            <td>Seafood Platter</td>
+                            <td>Mix of shrimp, calamari, and fish fillet</td>
+                            <td>$32.99</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="menu-category">
+                <h3> Refreshing Drinks</h3>
+                <table class="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Description</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Classic Mojito</td>
+                            <td>Fresh mint, lime, and rum</td>
+                            <td>$8.99</td>
+                        </tr>
+                        <tr>
+                            <td>Pina Colada</td>
+                            <td>Coconut cream, pineapple juice, and rum</td>
+                            <td>$9.99</td>
+                        </tr>
+                        <tr>
+                            <td>Iced Latte</td>
+                            <td>Espresso with chilled milk</td>
+                            <td>$5.99</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="menu-category">
+                <h3> Fresh Juices</h3>
+                <table class="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Description</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Mango Tango</td>
+                            <td>Fresh mango with a hint of lime</td>
+                            <td>$5.99</td>
+                        </tr>
+                        <tr>
+                            <td>Watermelon Mint</td>
+                            <td>Refreshing watermelon with fresh mint</td>
+                            <td>$4.99</td>
+                        </tr>
+                        <tr>
+                            <td>Citrus Blast</td>
+                            <td>Orange, grapefruit, and lemon blend</td>
+                            <td>$5.49</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 4: ORDER FORM -->
+    <div id="order-page" class="page">
+        <!-- Breadcrumb Navigation -->
+        <div class="breadcrumb">
+            <a href="#" data-page="home" class="breadcrumb-link">Home</a>
+            <span class="breadcrumb-separator">›</span>
+            <a href="#" data-page="order" class="breadcrumb-link active-breadcrumb">Order</a>
+        </div>
+        
+        <div class="order-section">
+            <div class="section-title">
+                <h2>Place Your Order</h2>
+                <p>Fill out the form below to order online</p>
+            </div>
+            
+            <div class="form-container">
+                <form id="order-form" class="order-form">
+                    <div class="form-group">
+                        <label for="full-name">Full Name *</label>
+                        <input type="text" id="full-name" name="full_name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="menu-select">Select Menu Item *</label>
+                        <select id="menu-select" name="menu_item" required>
+                            <option value="">Choose a dish</option>
+                            <option value="Grilled Salmon">Grilled Salmon - $24.99</option>
+                            <option value="Lemon Herb Tilapia">Lemon Herb Tilapia - $18.99</option>
+                            <option value="Seafood Platter">Seafood Platter - $32.99</option>
+                            <option value="Classic Mojito">Classic Mojito - $8.99</option>
+                            <option value="Pina Colada">Pina Colada - $9.99</option>
+                            <option value="Iced Latte">Iced Latte - $5.99</option>
+                            <option value="Mango Tango">Mango Tango - $5.99</option>
+                            <option value="Watermelon Mint">Watermelon Mint - $4.99</option>
+                            <option value="Citrus Blast">Citrus Blast - $5.49</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="address">Delivery Address *</label>
+                        <textarea id="address" name="address" rows="3" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="order-date">Order Date *</label>
+                        <input type="date" id="order-date" name="order_date" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <button type="submit" class="btn-submit">Place Order</button>
+                    </div>
+                    
+                    <div id="order-message" class="message-area"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 5: GALLERY (At least 5 images - each links to Order page) -->
+    <div id="gallery-page" class="page">
+        <!-- Breadcrumb Navigation -->
+        <div class="breadcrumb">
+            <a href="#" data-page="home" class="breadcrumb-link">Home</a>
+            <span class="breadcrumb-separator">›</span>
+            <a href="#" data-page="gallery" class="breadcrumb-link active-breadcrumb">Gallery</a>
+        </div>
+        
+        <div class="gallery-section">
+            <div class="section-title">
+                <h2>Our Food & Drinks Gallery</h2>
+                <p>Click any image to order instantly</p>
+            </div>
+            
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <a href="#" class="gallery-link" data-item="Grilled Salmon">
+                        <img src="images/food1.jpg" alt="Grilled Salmon" class="gallery-img">
+                        <div class="gallery-caption">Grilled Salmon</div>
+                    </a>
+                </div>
+                
+                <div class="gallery-item">
+                    <a href="#" class="gallery-link" data-item="Seafood Platter">
+                        <img src="images/food2.jpg" alt="Seafood Platter" class="gallery-img">
+                        <div class="gallery-caption">Seafood Platter</div>
+                    </a>
+                </div>
+                
+                <div class="gallery-item">
+                    <a href="#" class="gallery-link" data-item="Lemon Herb Tilapia">
+                        <img src="images/food3.jpg" alt="Lemon Herb Tilapia" class="gallery-img">
+                        <div class="gallery-caption">Lemon Herb Tilapia</div>
+                    </a>
+                </div>
+                
+                <div class="gallery-item">
+                    <a href="#" class="gallery-link" data-item="Mango Tango">
+                        <img src="images/drink1.jpg" alt="Mango Tango Juice" class="gallery-img">
+                        <div class="gallery-caption">Mango Tango</div>
+                    </a>
+                </div>
+                
+                <div class="gallery-item">
+                    <a href="#" class="gallery-link" data-item="Classic Mojito">
+                        <img src="images/drink2.jpg" alt="Classic Mojito" class="gallery-img">
+                        <div class="gallery-caption">Classic Mojito</div>
+                    </a>
+                </div>
+                
+                <div class="gallery-item">
+                    <a href="#" class="gallery-link" data-item="Watermelon Mint">
+                        <img src="images/juice1.jpg" alt="Watermelon Mint" class="gallery-img">
+                        <div class="gallery-caption">Watermelon Mint</div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 6: CONTACT US -->
+    <div id="contact-page" class="page">
+        <!-- Breadcrumb Navigation -->
+        <div class="breadcrumb">
+            <a href="#" data-page="home" class="breadcrumb-link">Home</a>
+            <span class="breadcrumb-separator">›</span>
+            <a href="#" data-page="contact" class="breadcrumb-link active-breadcrumb">Contact Us</a>
+        </div>
+        
+        <div class="contact-section">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>We'd love to hear from you</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon"></div>
+                        <h3>Address</h3>
+                        <p>123 Moonlight Street<br>Downtown City, DC 12345</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"></div>
+                        <h3>Phone</h3>
+                        <p>+250 722 167 356<br>+250 792 499 878</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"></div>
+                        <h3>Email</h3>
+                        <p>info@moonhotel.com<br>reservations@moonhotel.com</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="contact-name">Full Name *</label>
+                            <input type="text" id="contact-name" name="full_name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-email">Email *</label>
+                            <input type="email" id="contact-email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-phone">Phone *</label>
+                            <input type="tel" id="contact-phone" name="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="location">Location</label>
+                            <input type="text" id="location" name="location">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <button type="submit" class="btn-submit">Send Message</button>
+                        </div>
+                        
+                        <div id="contact-message" class="message-area"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    <div class="footer-content">
+        <p>&copy; 2025 Moon Hotel. All Rights Reserved.</p>
+        <p>Experience Luxury at Moon Hotel</p>
+    </div>
+</div>
+
+<!-- ========== ADMIN LOGIN MODAL ========== -->
+<div id="admin-modal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3> Admin Login</h3>
+            <span class="close-modal">&times;</span>
+        </div>
+        <div class="modal-body">
+            <form id="admin-login-form">
+                <div class="form-group">
+                    <label for="admin-username">Username</label>
+                    <input type="text" id="admin-username" name="username" required placeholder="Enter username">
+                </div>
+                <div class="form-group">
+                    <label for="admin-password">Password</label>
+                    <input type="password" id="admin-password" name="password" required placeholder="Enter password">
+                </div>
+                <button type="submit" class="btn-submit">Login</button>
+                <div id="login-message" class="message-area"></div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- ========== ADMIN DASHBOARD PANEL (hidden by default) ========== -->
+<div id="admin-dashboard" class="admin-dashboard" style="display: none;">
+    <div class="dashboard-header">
+        <h2> Admin Dashboard - Customer Orders</h2>
+        <div class="dashboard-buttons">
+            <button id="refresh-orders" class="btn-refresh">Refresh Orders</button>
+            <button id="logout-btn" class="btn-logout">Logout</button>
+            <button id="close-dashboard" class="btn-close">✖ Close</button>
+        </div>
+    </div>
+    <div class="dashboard-content">
+        <div class="orders-stats">
+            <div class="stat-card">
+                <h3>Total Orders</h3>
+                <p id="total-orders">0</p>
+            </div>
+        </div>
+        <div id="orders-table-container" class="orders-table-container">
+            <p style="text-align: center; padding: 2rem;">Loading orders...</p>
+        </div>
+    </div>
+</div>
+
+<!-- Link to JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
